@@ -5,54 +5,54 @@ Note: Teams with * or those written as abbreviations (e.g. BREC) are likely new 
 
 |   Neutral | Away                   | Away Win Prob.   |   Away Pred. Spread | Live Away Spread   | Home                  | Home Win Prob.   |   Home Pred. Spread | Abs. Pred. Diff.   |
 |----------:|:-----------------------|:-----------------|--------------------:|:-------------------|:----------------------|:-----------------|--------------------:|:-------------------|
-|         1 | Maine                  | 60%              |                -2.6 | 5.5                | Niagara               | 40%              |                 2.6 | 8.1                |
-|         1 | Merrimack              | 44%              |                 1.6 | -7.5               | Colgate               | 56%              |                -1.6 | 9.1                |
-|         1 | Memphis                | 64%              |                -3.8 | -8.5               | Dayton                | 36%              |                 3.8 | 4.7                |
-|         0 | Dartmouth              | 17%              |                10.2 | 8.5                | Appalachian State     | 83%              |               -10.2 | 1.7                |
-|         1 | UMass-Lowell           | 45%              |                 1.2 | 1.5                | Radford               | 55%              |                -1.2 | 0.3                |
-|         0 | Loyola (IL)            | 57%              |                -1.8 | -1.5               | UMass                 | 43%              |                 1.8 | 0.3                |
-|         0 | Canisius               | 1%               |                23   | 22.5               | UIC                   | 99%              |               -23   | 0.5                |
-|         0 | IU Indy                | 7%               |                15.6 | 13.5               | Tulsa                 | 93%              |               -15.6 | 2.1                |
-|         0 | Rice                   | 28%              |                 6   | 5.5                | Arkansas State        | 72%              |                -6   | 0.5                |
-|         0 | Utah State             | 57%              |                -1.8 | 1.5                | New Mexico            | 43%              |                 1.8 | 3.3                |
-|         0 | North Dakota           | 19%              |                 9.1 | 10.5               | Green Bay             | 81%              |                -9.1 | 1.4                |
-|         0 | Louisiana-Monroe       | 13%              |                11.6 | 9.5                | Tulane                | 87%              |               -11.6 | 2.1                |
-|         0 | Davidson               | 57%              |                -1.8 | -1.5               | Florida Atlantic      | 43%              |                 1.8 | 0.3                |
-|         0 | Quinnipiac             | 18%              |                 9.6 | 9.5                | Yale                  | 82%              |                -9.6 | 0.1                |
-|         0 | New Hampshire          | 61%              |                -3   | -3.5               | Holy Cross            | 39%              |                 3   | 0.5                |
-|         0 | West Georgia           | 44%              |                 1.5 | 1.5                | USC Upstate           | 56%              |                -1.5 | 0.0                |
-|         0 | NJIT                   | 22%              |                 8   | 6.5                | Sacred Heart          | 78%              |                -8   | 1.5                |
-|         0 | Central Connecticut    | 24%              |                 7.5 | 8.5                | Fairfield             | 76%              |                -7.5 | 1.0                |
-|         0 | Howard                 | 21%              |                 8.5 | 8.5                | College of Charleston | 79%              |                -8.5 | 0.0                |
-|         0 | Milwaukee              | 4%               |                18   | 17.5               | Oregon State          | 96%              |               -18   | 0.5                |
-|         0 | Vermont                | 39%              |                 2.8 | 1.5                | Hofstra               | 61%              |                -2.8 | 1.3                |
-|         0 | Le Moyne               | 30%              |                 5.4 | 6.5                | Lafayette             | 70%              |                -5.4 | 1.1                |
-|         0 | Western Carolina       | 15%              |                10.8 | 10.5               | Charlotte             | 85%              |               -10.8 | 0.3                |
-|         0 | Tennessee State        | 1%               |                23.9 | 23.5               | Oklahoma State        | 99%              |               -23.9 | 0.4                |
-|         0 | Eastern Washington     | 13%              |                11.7 | 12.5               | Wyoming               | 87%              |               -11.7 | 0.8                |
+|         0 | Rice                   | 28%              |                 6   | -1.5               | Arkansas State        | 72%              |                -6   | 7.5                |
+|         0 | Milwaukee              | 4%               |                18   | 1.5                | Oregon State          | 96%              |               -18   | 16.5               |
+|         0 | Eastern Washington     | 13%              |                11.7 | 33.5               | Wyoming               | 87%              |               -11.7 | 21.8               |
+|         0 | Western Carolina       | 15%              |                10.8 | 4.5                | Charlotte             | 85%              |               -10.8 | 6.3                |
+|         0 | Tennessee State        | 1%               |                23.9 | 12.5               | Oklahoma State        | 99%              |               -23.9 | 11.4               |
 |         0 | Malone                 | 5%               |                21.5 | NL                 | Kent State            | 95%              |               -21.5 | N/A                |
-|         0 | Maryland-Eastern Shore | 9%               |                14.1 | 14.5               | Longwood              | 91%              |               -14.1 | 0.4                |
-|         0 | West Florida           | 0%               |                29   | 24.5               | Florida State         | 100%             |               -29   | 4.5                |
-|         1 | South Florida          | 27%              |                 6.4 | 5.5                | Saint Louis           | 73%              |                -6.4 | 0.9                |
-|         1 | North Dakota State     | 13%              |                11.7 | 11.5               | Boise State           | 87%              |               -11.7 | 0.2                |
-|         0 | Portland               | 7%               |                15.2 | 16.5               | Stanford              | 93%              |               -15.2 | 1.3                |
-|         0 | Morehead State         | 11%              |                12.8 | 12.5               | ETSU                  | 89%              |               -12.8 | 0.3                |
+|         0 | Maryland-Eastern Shore | 9%               |                14.1 | 15.5               | Longwood              | 91%              |               -14.1 | 1.4                |
+|         0 | West Florida           | 0%               |                29   | 23.5               | Florida State         | 100%             |               -29   | 5.5                |
+|         1 | South Florida          | 27%              |                 6.4 | 7.5                | Saint Louis           | 73%              |                -6.4 | 1.1                |
+|         0 | Hampton                | 22%              |                 8   | 10.5               | American              | 78%              |                -8   | 2.5                |
+|         0 | Grambling              | 21%              |                 8.4 | 4.5                | Southern Miss         | 79%              |                -8.4 | 3.9                |
+|         0 | William & Mary         | 29%              |                 5.9 | 4.5                | James Madison         | 71%              |                -5.9 | 1.4                |
+|         0 | Iona                   | 49%              |                 0.2 | -2.5               | Bryant                | 51%              |                -0.2 | 2.7                |
 |         0 | UTSA                   | 58%              |                -2.2 | -1.5               | SIU-Edwardsville      | 42%              |                 2.2 | 0.7                |
-|         0 | William & Mary         | 29%              |                 5.9 | 5.5                | James Madison         | 71%              |                -5.9 | 0.4                |
-|         0 | Tarleton State         | 68%              |                -4.9 | -4.5               | Texas Southern        | 32%              |                 4.9 | 0.4                |
-|         0 | Iona                   | 49%              |                 0.2 | -1.5               | Bryant                | 51%              |                -0.2 | 1.7                |
-|         0 | Hampton                | 22%              |                 8   | 7.5                | American              | 78%              |                -8   | 0.5                |
-|         0 | Grambling              | 21%              |                 8.4 | 7.5                | Southern Miss         | 79%              |                -8.4 | 0.9                |
-|         0 | Queens (NC)            | 0%               |                32.3 | 35.5               | Houston               | 100%             |               -32.3 | 3.2                |
-|         0 | Arkansas-Monticello    | 0%               |                41.6 | NL                 | Alabama State         | 100%             |               -41.6 | N/A                |
+|         0 | Queens (NC)            | 0%               |                32.3 | 26.5               | Houston               | 100%             |               -32.3 | 5.8                |
+|         0 | Portland               | 7%               |                15.2 | 20.5               | Stanford              | 93%              |               -15.2 | 5.3                |
+|         0 | Morehead State         | 11%              |                12.8 | 2.5                | ETSU                  | 89%              |               -12.8 | 10.3               |
+|         1 | North Dakota State     | 13%              |                11.7 | 16.5               | Boise State           | 87%              |               -11.7 | 4.8                |
+|         0 | Tarleton State         | 68%              |                -4.9 | -10.5              | Texas Southern        | 32%              |                 4.9 | 5.6                |
 |         0 | Point University*      | 1%               |                35.1 | NL                 | Samford               | 99%              |               -35.1 | N/A                |
-|         0 | Nicholls State         | 5%               |                17   | 19.5               | Texas State           | 95%              |               -17   | 2.5                |
-|         0 | Florida Gulf Coast     | 59%              |                -2.5 | -3.5               | New Orleans           | 41%              |                 2.5 | 1.0                |
+|         0 | Arkansas-Monticello    | 0%               |                41.6 | NL                 | Alabama State         | 100%             |               -41.6 | N/A                |
+|         0 | Nicholls State         | 5%               |                17   | 18.5               | Texas State           | 95%              |               -17   | 1.5                |
+|         0 | Florida Gulf Coast     | 59%              |                -2.5 | -2.5               | New Orleans           | 41%              |                 2.5 | 0.0                |
 |         0 | Lipscomb               | 1%               |                23.2 | 24.5               | Ohio State            | 99%              |               -23.2 | 1.3                |
 |         1 | South Dakota State     | 46%              |                 1.1 | 1.5                | Fresno State          | 54%              |                -1.1 | 0.4                |
 |         1 | Drake                  | 46%              |                 0.9 | 1.5                | North Texas           | 54%              |                -0.9 | 0.6                |
 |         0 | Norfolk State          | 1%               |                24.9 | 22.5               | Washington            | 99%              |               -24.9 | 2.4                |
 |         0 | Incarnate Word         | 0%               |                28.3 | 30.5               | Grand Canyon          | 100%             |               -28.3 | 2.2                |
+|         1 | Merrimack              | 44%              |                 1.6 | NL                 | Colgate               | 56%              |                -1.6 | N/A                |
+|         1 | Maine                  | 60%              |                -2.6 | NL                 | Niagara               | 40%              |                 2.6 | N/A                |
+|         0 | Dartmouth              | 17%              |                10.2 | NL                 | Appalachian State     | 83%              |               -10.2 | N/A                |
+|         1 | UMass-Lowell           | 45%              |                 1.2 | NL                 | Radford               | 55%              |                -1.2 | N/A                |
+|         0 | Loyola (IL)            | 57%              |                -1.8 | NL                 | UMass                 | 43%              |                 1.8 | N/A                |
+|         1 | Memphis                | 64%              |                -3.8 | NL                 | Dayton                | 36%              |                 3.8 | N/A                |
+|         0 | Canisius               | 1%               |                23   | NL                 | UIC                   | 99%              |               -23   | N/A                |
+|         0 | Central Connecticut    | 24%              |                 7.5 | NL                 | Fairfield             | 76%              |                -7.5 | N/A                |
+|         0 | Louisiana-Monroe       | 13%              |                11.6 | NL                 | Tulane                | 87%              |               -11.6 | N/A                |
+|         0 | New Hampshire          | 61%              |                -3   | NL                 | Holy Cross            | 39%              |                 3   | N/A                |
+|         0 | Quinnipiac             | 18%              |                 9.6 | NL                 | Yale                  | 82%              |                -9.6 | N/A                |
+|         0 | Davidson               | 57%              |                -1.8 | NL                 | Florida Atlantic      | 43%              |                 1.8 | N/A                |
+|         0 | Howard                 | 21%              |                 8.5 | NL                 | College of Charleston | 79%              |                -8.5 | N/A                |
+|         0 | IU Indy                | 7%               |                15.6 | NL                 | Tulsa                 | 93%              |               -15.6 | N/A                |
+|         0 | West Georgia           | 44%              |                 1.5 | NL                 | USC Upstate           | 56%              |                -1.5 | N/A                |
+|         0 | North Dakota           | 19%              |                 9.1 | NL                 | Green Bay             | 81%              |                -9.1 | N/A                |
+|         0 | NJIT                   | 22%              |                 8   | NL                 | Sacred Heart          | 78%              |                -8   | N/A                |
+|         0 | Utah State             | 57%              |                -1.8 | NL                 | New Mexico            | 43%              |                 1.8 | N/A                |
+|         0 | Vermont                | 39%              |                 2.8 | NL                 | Hofstra               | 61%              |                -2.8 | N/A                |
+|         0 | Le Moyne               | 30%              |                 5.4 | NL                 | Lafayette             | 70%              |                -5.4 | N/A                |
 
 # Top 100 Teams by ELO Rating
 |     | Team              |   Elo Rating |   7 Day Change |
