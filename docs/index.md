@@ -1,159 +1,124 @@
-# NCAAM ELO Game Predictions for 2026-11-29 - @grdavis
+# NCAAM ELO Game Predictions for 2026-11-30 - @grdavis
 Below are predictions for today's Men's college basketball games using a Kalman filter rating model (on an Elo-style scale). Check out the full [college-basketball-elo](https://github.com/grdavis/college-basketball-elo) repository on github to see methodology and more.
 
 Note: Teams with * or those written as abbreviations (e.g. BREC) are likely new to the model (i.e. they haven't played any/many D1 games) and predictions are more uncertain.
 
-|   Neutral | Away                   | Away Win Prob.   |   Away Pred. Spread | Live Away Spread   | Home                  | Home Win Prob.   |   Home Pred. Spread | Abs. Pred. Diff.   |
-|----------:|:-----------------------|:-----------------|--------------------:|:-------------------|:----------------------|:-----------------|--------------------:|:-------------------|
-|         0 | Rice                   | 28%              |                 6   | -1.5               | Arkansas State        | 72%              |                -6   | 7.5                |
-|         0 | Milwaukee              | 4%               |                18   | 1.5                | Oregon State          | 96%              |               -18   | 16.5               |
-|         0 | Eastern Washington     | 13%              |                11.7 | 33.5               | Wyoming               | 87%              |               -11.7 | 21.8               |
-|         0 | Western Carolina       | 15%              |                10.8 | 4.5                | Charlotte             | 85%              |               -10.8 | 6.3                |
-|         0 | Tennessee State        | 1%               |                23.9 | 12.5               | Oklahoma State        | 99%              |               -23.9 | 11.4               |
-|         0 | Malone                 | 5%               |                21.5 | NL                 | Kent State            | 95%              |               -21.5 | N/A                |
-|         0 | Maryland-Eastern Shore | 9%               |                14.1 | 15.5               | Longwood              | 91%              |               -14.1 | 1.4                |
-|         0 | West Florida           | 0%               |                29   | 23.5               | Florida State         | 100%             |               -29   | 5.5                |
-|         1 | South Florida          | 27%              |                 6.4 | 7.5                | Saint Louis           | 73%              |                -6.4 | 1.1                |
-|         0 | Hampton                | 22%              |                 8   | 10.5               | American              | 78%              |                -8   | 2.5                |
-|         0 | Grambling              | 21%              |                 8.4 | 4.5                | Southern Miss         | 79%              |                -8.4 | 3.9                |
-|         0 | William & Mary         | 29%              |                 5.9 | 4.5                | James Madison         | 71%              |                -5.9 | 1.4                |
-|         0 | Iona                   | 49%              |                 0.2 | -2.5               | Bryant                | 51%              |                -0.2 | 2.7                |
-|         0 | UTSA                   | 58%              |                -2.2 | -1.5               | SIU-Edwardsville      | 42%              |                 2.2 | 0.7                |
-|         0 | Queens (NC)            | 0%               |                32.3 | 26.5               | Houston               | 100%             |               -32.3 | 5.8                |
-|         0 | Portland               | 7%               |                15.2 | 20.5               | Stanford              | 93%              |               -15.2 | 5.3                |
-|         0 | Morehead State         | 11%              |                12.8 | 2.5                | ETSU                  | 89%              |               -12.8 | 10.3               |
-|         1 | North Dakota State     | 13%              |                11.7 | 16.5               | Boise State           | 87%              |               -11.7 | 4.8                |
-|         0 | Tarleton State         | 68%              |                -4.9 | -10.5              | Texas Southern        | 32%              |                 4.9 | 5.6                |
-|         0 | Point University*      | 1%               |                35.1 | NL                 | Samford               | 99%              |               -35.1 | N/A                |
-|         0 | Arkansas-Monticello    | 0%               |                41.6 | NL                 | Alabama State         | 100%             |               -41.6 | N/A                |
-|         0 | Nicholls State         | 5%               |                17   | 18.5               | Texas State           | 95%              |               -17   | 1.5                |
-|         0 | Florida Gulf Coast     | 59%              |                -2.5 | -2.5               | New Orleans           | 41%              |                 2.5 | 0.0                |
-|         0 | Lipscomb               | 1%               |                23.2 | 24.5               | Ohio State            | 99%              |               -23.2 | 1.3                |
-|         1 | South Dakota State     | 46%              |                 1.1 | 1.5                | Fresno State          | 54%              |                -1.1 | 0.4                |
-|         1 | Drake                  | 46%              |                 0.9 | 1.5                | North Texas           | 54%              |                -0.9 | 0.6                |
-|         0 | Norfolk State          | 1%               |                24.9 | 22.5               | Washington            | 99%              |               -24.9 | 2.4                |
-|         0 | Incarnate Word         | 0%               |                28.3 | 30.5               | Grand Canyon          | 100%             |               -28.3 | 2.2                |
-|         1 | Merrimack              | 44%              |                 1.6 | NL                 | Colgate               | 56%              |                -1.6 | N/A                |
-|         1 | Maine                  | 60%              |                -2.6 | NL                 | Niagara               | 40%              |                 2.6 | N/A                |
-|         0 | Dartmouth              | 17%              |                10.2 | NL                 | Appalachian State     | 83%              |               -10.2 | N/A                |
-|         1 | UMass-Lowell           | 45%              |                 1.2 | NL                 | Radford               | 55%              |                -1.2 | N/A                |
-|         0 | Loyola (IL)            | 57%              |                -1.8 | NL                 | UMass                 | 43%              |                 1.8 | N/A                |
-|         1 | Memphis                | 64%              |                -3.8 | NL                 | Dayton                | 36%              |                 3.8 | N/A                |
-|         0 | Canisius               | 1%               |                23   | NL                 | UIC                   | 99%              |               -23   | N/A                |
-|         0 | Central Connecticut    | 24%              |                 7.5 | NL                 | Fairfield             | 76%              |                -7.5 | N/A                |
-|         0 | Louisiana-Monroe       | 13%              |                11.6 | NL                 | Tulane                | 87%              |               -11.6 | N/A                |
-|         0 | New Hampshire          | 61%              |                -3   | NL                 | Holy Cross            | 39%              |                 3   | N/A                |
-|         0 | Quinnipiac             | 18%              |                 9.6 | NL                 | Yale                  | 82%              |                -9.6 | N/A                |
-|         0 | Davidson               | 57%              |                -1.8 | NL                 | Florida Atlantic      | 43%              |                 1.8 | N/A                |
-|         0 | Howard                 | 21%              |                 8.5 | NL                 | College of Charleston | 79%              |                -8.5 | N/A                |
-|         0 | IU Indy                | 7%               |                15.6 | NL                 | Tulsa                 | 93%              |               -15.6 | N/A                |
-|         0 | West Georgia           | 44%              |                 1.5 | NL                 | USC Upstate           | 56%              |                -1.5 | N/A                |
-|         0 | North Dakota           | 19%              |                 9.1 | NL                 | Green Bay             | 81%              |                -9.1 | N/A                |
-|         0 | NJIT                   | 22%              |                 8   | NL                 | Sacred Heart          | 78%              |                -8   | N/A                |
-|         0 | Utah State             | 57%              |                -1.8 | NL                 | New Mexico            | 43%              |                 1.8 | N/A                |
-|         0 | Vermont                | 39%              |                 2.8 | NL                 | Hofstra               | 61%              |                -2.8 | N/A                |
-|         0 | Le Moyne               | 30%              |                 5.4 | NL                 | Lafayette             | 70%              |                -5.4 | N/A                |
+|   Neutral | Away                       | Away Win Prob.   |   Away Pred. Spread | Live Away Spread   | Home                | Home Win Prob.   |   Home Pred. Spread | Abs. Pred. Diff.   |
+|----------:|:---------------------------|:-----------------|--------------------:|:-------------------|:--------------------|:-----------------|--------------------:|:-------------------|
+|         0 | Rider                      | 0%               |                41.8 | 45.5               | UConn               | 100%             |               -41.8 | 3.7                |
+|         0 | Central Penn College       | 0%               |                38.7 | NL                 | Coppin State        | 100%             |               -38.7 | N/A                |
+|         0 | Florida A&M                | 2%               |                21.6 | 26.5               | Kennesaw State      | 98%              |               -21.6 | 4.9                |
+|         0 | Binghamton                 | 45%              |                 1.4 | 3.5                | Fairleigh Dickinson | 55%              |                -1.4 | 2.1                |
+|         0 | Southeast Missouri State   | 2%               |                21.3 | 19.5               | Wichita State       | 98%              |               -21.3 | 1.8                |
+|         0 | Champion Christian College | 0%               |                46.8 | NL                 | McNeese State       | 100%             |               -46.8 | N/A                |
+|         0 | Montana State              | 71%              |                -5.9 | -4.5               | South Dakota        | 29%              |                 5.9 | 1.4                |
+|         0 | Washington State           | 15%              |                10.7 | 10.5               | Murray State        | 85%              |               -10.7 | 0.2                |
+|         0 | Lindenwood                 | 19%              |                 9.2 | 7.5                | Missouri State      | 81%              |                -9.2 | 1.7                |
+|         0 | Peru State*                | 3%               |                30.6 | NL                 | Kansas City         | 97%              |               -30.6 | N/A                |
+|         0 | Chicago State              | 16%              |                10.5 | 8.5                | Evansville          | 84%              |               -10.5 | 2.0                |
+|         0 | Western Illinois           | 10%              |                13.2 | 13.5               | Houston Christian   | 90%              |               -13.2 | 0.3                |
+|         0 | Montana                    | 2%               |                21.4 | 23.5               | Arizona State       | 98%              |               -21.4 | 2.1                |
 
 # Top 100 Teams by ELO Rating
 |     | Team              |   Elo Rating |   7 Day Change |
 |----:|:------------------|-------------:|---------------:|
-|   1 | Illinois          |         2215 |            +24 |
-|   2 | Houston           |         2137 |            +10 |
-|   3 | Duke              |         2129 |             +9 |
-|   4 | Florida           |         2118 |             -8 |
-|   5 | Arizona           |         2083 |            +15 |
-|   6 | Vanderbilt        |         2078 |            +30 |
-|   7 | UConn             |         2066 |             -2 |
-|   8 | Kansas            |         2054 |             -9 |
-|   9 | Virginia          |         2047 |            +21 |
-|  10 | Texas Tech        |         2042 |            -20 |
-|  11 | Louisville        |         2041 |            +56 |
+|   1 | Illinois          |         2216 |            +25 |
+|   2 | Houston           |         2146 |            +20 |
+|   3 | Duke              |         2130 |            +10 |
+|   4 | Florida           |         2119 |             -8 |
+|   5 | Arizona           |         2082 |            +13 |
+|   6 | Vanderbilt        |         2078 |            +29 |
+|   7 | UConn             |         2067 |             -2 |
+|   8 | Kansas            |         2055 |             -5 |
+|   9 | Virginia          |         2048 |            +21 |
+|  10 | Louisville        |         2041 |            +54 |
+|  11 | Texas Tech        |         2040 |            -22 |
 |  12 | Miami (FL)        |         2038 |            +15 |
-|  13 | Gonzaga           |         2024 |            +22 |
-|  14 | Texas             |         2023 |            -12 |
-|  15 | St. John's (NY)   |         2022 |            +28 |
-|  16 | Michigan State    |         2021 |             +2 |
-|  17 | Alabama           |         2015 |            -33 |
-|  18 | UCLA              |         2006 |            -19 |
-|  19 | Nebraska          |         1990 |             -3 |
-|  20 | Iowa State        |         1988 |            -10 |
-|  21 | USC               |         1985 |            -10 |
-|  22 | Texas A&M         |         1971 |             -7 |
-|  23 | BYU               |         1966 |            -39 |
-|  24 | Marquette         |         1956 |             +1 |
-|  25 | Michigan          |         1956 |            -30 |
-|  26 | Iowa              |         1950 |             +2 |
-|  27 | LSU               |         1944 |             -3 |
-|  28 | Missouri          |         1942 |            -18 |
-|  29 | Indiana           |         1939 |             +4 |
-|  30 | Utah State        |         1939 |            +40 |
-|  31 | Baylor            |         1938 |            -10 |
-|  32 | Cincinnati        |         1928 |            -29 |
-|  33 | Arkansas          |         1928 |             -1 |
-|  34 | Ole Miss          |         1923 |            +49 |
-|  35 | Tennessee         |         1918 |             +3 |
-|  36 | Auburn            |         1915 |            +22 |
-|  37 | West Virginia     |         1910 |            +11 |
-|  38 | Oklahoma State    |         1903 |            +30 |
-|  39 | Xavier            |         1899 |             -7 |
-|  40 | Ohio State        |         1898 |             -7 |
-|  41 | Purdue            |         1894 |            -24 |
-|  42 | TCU               |         1893 |            +25 |
-|  43 | Creighton         |         1891 |            +23 |
-|  44 | Providence        |         1888 |             -6 |
-|  45 | Florida State     |         1878 |            +14 |
+|  13 | Texas             |         2024 |            -14 |
+|  14 | Gonzaga           |         2023 |            +21 |
+|  15 | Michigan State    |         2021 |             +2 |
+|  16 | St. John's (NY)   |         2021 |            +27 |
+|  17 | Alabama           |         2016 |            -33 |
+|  18 | UCLA              |         2005 |            -31 |
+|  19 | Nebraska          |         1990 |             +3 |
+|  20 | Iowa State        |         1986 |            -15 |
+|  21 | USC               |         1984 |            -12 |
+|  22 | Texas A&M         |         1969 |            -12 |
+|  23 | BYU               |         1962 |            -43 |
+|  24 | Michigan          |         1957 |            -33 |
+|  25 | Marquette         |         1956 |             -6 |
+|  26 | Iowa              |         1950 |             +3 |
+|  27 | Missouri          |         1943 |            -18 |
+|  28 | LSU               |         1942 |             -5 |
+|  29 | Indiana           |         1940 |             +4 |
+|  30 | Baylor            |         1937 |            -12 |
+|  31 | Cincinnati        |         1929 |             -6 |
+|  32 | Arkansas          |         1928 |             -2 |
+|  33 | Utah State        |         1923 |            +29 |
+|  34 | Ole Miss          |         1922 |            +45 |
+|  35 | Tennessee         |         1919 |             +4 |
+|  36 | Auburn            |         1914 |            +21 |
+|  37 | West Virginia     |         1911 |            +13 |
+|  38 | Ohio State        |         1902 |             -0 |
+|  39 | Xavier            |         1900 |             -7 |
+|  40 | Oklahoma State    |         1894 |             -3 |
+|  41 | Purdue            |         1894 |            -23 |
+|  42 | TCU               |         1893 |            +24 |
+|  43 | Creighton         |         1890 |            +22 |
+|  44 | Providence        |         1887 |             -7 |
+|  45 | Florida State     |         1861 |             -3 |
 |  46 | Villanova         |         1854 |            -13 |
-|  47 | Minnesota         |         1850 |            -12 |
-|  48 | Kentucky          |         1847 |             -6 |
-|  49 | Virginia Tech     |         1847 |            -32 |
-|  50 | Maryland          |         1845 |            -16 |
-|  51 | Georgia           |         1845 |            -17 |
-|  52 | Wisconsin         |         1845 |            +13 |
-|  53 | Grand Canyon      |         1842 |            +25 |
-|  54 | Saint Louis       |         1837 |            -21 |
-|  55 | NC State          |         1836 |             -4 |
-|  56 | UNC               |         1835 |             +3 |
-|  57 | Saint Mary's      |         1825 |            +35 |
-|  58 | Oregon            |         1820 |             +3 |
-|  59 | New Mexico        |         1820 |             -1 |
-|  60 | Pitt              |         1812 |            +17 |
-|  61 | DePaul            |         1812 |            +13 |
+|  47 | Kentucky          |         1849 |             -4 |
+|  48 | Minnesota         |         1849 |            -24 |
+|  49 | Wisconsin         |         1847 |            +14 |
+|  50 | Virginia Tech     |         1846 |            -16 |
+|  51 | Georgia           |         1846 |            -16 |
+|  52 | Maryland          |         1845 |            -16 |
+|  53 | NC State          |         1839 |             -0 |
+|  54 | UNC               |         1838 |             +6 |
+|  55 | Grand Canyon      |         1838 |            +20 |
+|  56 | New Mexico        |         1837 |            +16 |
+|  57 | Saint Louis       |         1830 |            -27 |
+|  58 | Saint Mary's      |         1823 |            +35 |
+|  59 | Oregon            |         1816 |             -1 |
+|  60 | DePaul            |         1813 |            +13 |
+|  61 | Pitt              |         1812 |            +19 |
 |  62 | Arizona State     |         1809 |            -10 |
-|  63 | VCU               |         1806 |             +5 |
-|  64 | Oklahoma          |         1798 |             -8 |
-|  65 | Mississippi State |         1793 |            -13 |
-|  66 | SMU               |         1792 |            -31 |
+|  63 | VCU               |         1804 |             +1 |
+|  64 | Oklahoma          |         1798 |             -9 |
+|  65 | Mississippi State |         1794 |            -13 |
+|  66 | SMU               |         1790 |            -33 |
 |  67 | Notre Dame        |         1785 |            -11 |
-|  68 | Wichita State     |         1775 |            +16 |
-|  69 | San Diego State   |         1764 |            +19 |
-|  70 | Georgetown        |         1761 |            +10 |
+|  68 | Wichita State     |         1776 |            +17 |
+|  69 | San Diego State   |         1762 |            +16 |
+|  70 | Georgetown        |         1761 |            +11 |
 |  71 | Syracuse          |         1759 |             -1 |
-|  72 | Rutgers           |         1758 |            +12 |
-|  73 | Nevada            |         1755 |            +19 |
-|  74 | Oregon State      |         1755 |             +4 |
-|  75 | High Point        |         1748 |            -19 |
-|  76 | Clemson           |         1745 |            -10 |
-|  77 | Memphis           |         1742 |            +34 |
-|  78 | UCF               |         1739 |             +6 |
-|  79 | South Carolina    |         1735 |            +14 |
-|  80 | Wake Forest       |         1734 |            +11 |
-|  81 | Butler            |         1732 |            +27 |
-|  82 | Seton Hall        |         1727 |             +2 |
-|  83 | Murray State      |         1726 |             -8 |
-|  84 | Stanford          |         1723 |            +13 |
-|  85 | Santa Clara       |         1719 |             -7 |
-|  86 | Washington        |         1713 |            +18 |
-|  87 | George Washington |         1709 |            -14 |
-|  88 | George Mason      |         1702 |            +43 |
-|  89 | Boise State       |         1701 |            +20 |
-|  90 | UCSB              |         1697 |            +16 |
-|  91 | California        |         1690 |            +38 |
-|  92 | Colorado          |         1685 |             -7 |
-|  93 | South Florida     |         1679 |            +18 |
-|  94 | Colorado State    |         1669 |             +8 |
-|  95 | Penn State        |         1666 |             -2 |
-|  96 | Boston College    |         1664 |             +1 |
-|  97 | Wyoming           |         1657 |             -3 |
-|  98 | Kansas State      |         1656 |            -45 |
-|  99 | Dayton            |         1647 |            -22 |
-| 100 | UNLV              |         1640 |            +14 |
+|  72 | Rutgers           |         1759 |            +12 |
+|  73 | Nevada            |         1754 |            +20 |
+|  74 | High Point        |         1748 |            -19 |
+|  75 | Oregon State      |         1744 |             -8 |
+|  76 | Clemson           |         1743 |            -13 |
+|  77 | UCF               |         1740 |             +7 |
+|  78 | Memphis           |         1736 |            +21 |
+|  79 | South Carolina    |         1735 |            +13 |
+|  80 | Wake Forest       |         1734 |            +12 |
+|  81 | Butler            |         1733 |            +22 |
+|  82 | Seton Hall        |         1728 |             +4 |
+|  83 | Murray State      |         1728 |             -6 |
+|  84 | Stanford          |         1728 |            +19 |
+|  85 | Santa Clara       |         1720 |             -3 |
+|  86 | Boise State       |         1715 |            +33 |
+|  87 | George Washington |         1709 |             +5 |
+|  88 | George Mason      |         1704 |            +45 |
+|  89 | UCSB              |         1697 |            +16 |
+|  90 | Wyoming           |         1692 |            +29 |
+|  91 | Washington        |         1691 |             -3 |
+|  92 | South Florida     |         1689 |            +28 |
+|  93 | California        |         1687 |            +36 |
+|  94 | Colorado          |         1683 |             -9 |
+|  95 | Boston College    |         1666 |            +16 |
+|  96 | Colorado State    |         1666 |             +7 |
+|  97 | Penn State        |         1665 |             -3 |
+|  98 | Kansas State      |         1656 |            -44 |
+|  99 | Dayton            |         1654 |             +7 |
+| 100 | Illinois State    |         1639 |            +11 |

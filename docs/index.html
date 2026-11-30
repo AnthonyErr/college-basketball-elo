@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NCAAM ELO Predictions - 2026-11-29</title>
+    <title>NCAAM ELO Predictions - 2026-11-30</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -83,169 +83,134 @@
     <!-- Raw markdown content for machine consumption -->
     <div id="raw-markdown" class="visually-hidden">
 <pre>
-# NCAAM ELO Game Predictions for 2026-11-29 - @grdavis
+# NCAAM ELO Game Predictions for 2026-11-30 - @grdavis
 Below are predictions for today&#x27;s Men&#x27;s college basketball games using a Kalman filter rating model (on an Elo-style scale). Check out the full [college-basketball-elo](https://github.com/grdavis/college-basketball-elo) repository on github to see methodology and more.
 
 Note: Teams with * or those written as abbreviations (e.g. BREC) are likely new to the model (i.e. they haven&#x27;t played any/many D1 games) and predictions are more uncertain.
 
-|   Neutral | Away                   | Away Win Prob.   |   Away Pred. Spread | Live Away Spread   | Home                  | Home Win Prob.   |   Home Pred. Spread | Abs. Pred. Diff.   |
-|----------:|:-----------------------|:-----------------|--------------------:|:-------------------|:----------------------|:-----------------|--------------------:|:-------------------|
-|         0 | Rice                   | 28%              |                 6   | -1.5               | Arkansas State        | 72%              |                -6   | 7.5                |
-|         0 | Milwaukee              | 4%               |                18   | 1.5                | Oregon State          | 96%              |               -18   | 16.5               |
-|         0 | Eastern Washington     | 13%              |                11.7 | 33.5               | Wyoming               | 87%              |               -11.7 | 21.8               |
-|         0 | Western Carolina       | 15%              |                10.8 | 4.5                | Charlotte             | 85%              |               -10.8 | 6.3                |
-|         0 | Tennessee State        | 1%               |                23.9 | 12.5               | Oklahoma State        | 99%              |               -23.9 | 11.4               |
-|         0 | Malone                 | 5%               |                21.5 | NL                 | Kent State            | 95%              |               -21.5 | N/A                |
-|         0 | Maryland-Eastern Shore | 9%               |                14.1 | 15.5               | Longwood              | 91%              |               -14.1 | 1.4                |
-|         0 | West Florida           | 0%               |                29   | 23.5               | Florida State         | 100%             |               -29   | 5.5                |
-|         1 | South Florida          | 27%              |                 6.4 | 7.5                | Saint Louis           | 73%              |                -6.4 | 1.1                |
-|         0 | Hampton                | 22%              |                 8   | 10.5               | American              | 78%              |                -8   | 2.5                |
-|         0 | Grambling              | 21%              |                 8.4 | 4.5                | Southern Miss         | 79%              |                -8.4 | 3.9                |
-|         0 | William &amp; Mary         | 29%              |                 5.9 | 4.5                | James Madison         | 71%              |                -5.9 | 1.4                |
-|         0 | Iona                   | 49%              |                 0.2 | -2.5               | Bryant                | 51%              |                -0.2 | 2.7                |
-|         0 | UTSA                   | 58%              |                -2.2 | -1.5               | SIU-Edwardsville      | 42%              |                 2.2 | 0.7                |
-|         0 | Queens (NC)            | 0%               |                32.3 | 26.5               | Houston               | 100%             |               -32.3 | 5.8                |
-|         0 | Portland               | 7%               |                15.2 | 20.5               | Stanford              | 93%              |               -15.2 | 5.3                |
-|         0 | Morehead State         | 11%              |                12.8 | 2.5                | ETSU                  | 89%              |               -12.8 | 10.3               |
-|         1 | North Dakota State     | 13%              |                11.7 | 16.5               | Boise State           | 87%              |               -11.7 | 4.8                |
-|         0 | Tarleton State         | 68%              |                -4.9 | -10.5              | Texas Southern        | 32%              |                 4.9 | 5.6                |
-|         0 | Point University*      | 1%               |                35.1 | NL                 | Samford               | 99%              |               -35.1 | N/A                |
-|         0 | Arkansas-Monticello    | 0%               |                41.6 | NL                 | Alabama State         | 100%             |               -41.6 | N/A                |
-|         0 | Nicholls State         | 5%               |                17   | 18.5               | Texas State           | 95%              |               -17   | 1.5                |
-|         0 | Florida Gulf Coast     | 59%              |                -2.5 | -2.5               | New Orleans           | 41%              |                 2.5 | 0.0                |
-|         0 | Lipscomb               | 1%               |                23.2 | 24.5               | Ohio State            | 99%              |               -23.2 | 1.3                |
-|         1 | South Dakota State     | 46%              |                 1.1 | 1.5                | Fresno State          | 54%              |                -1.1 | 0.4                |
-|         1 | Drake                  | 46%              |                 0.9 | 1.5                | North Texas           | 54%              |                -0.9 | 0.6                |
-|         0 | Norfolk State          | 1%               |                24.9 | 22.5               | Washington            | 99%              |               -24.9 | 2.4                |
-|         0 | Incarnate Word         | 0%               |                28.3 | 30.5               | Grand Canyon          | 100%             |               -28.3 | 2.2                |
-|         1 | Merrimack              | 44%              |                 1.6 | NL                 | Colgate               | 56%              |                -1.6 | N/A                |
-|         1 | Maine                  | 60%              |                -2.6 | NL                 | Niagara               | 40%              |                 2.6 | N/A                |
-|         0 | Dartmouth              | 17%              |                10.2 | NL                 | Appalachian State     | 83%              |               -10.2 | N/A                |
-|         1 | UMass-Lowell           | 45%              |                 1.2 | NL                 | Radford               | 55%              |                -1.2 | N/A                |
-|         0 | Loyola (IL)            | 57%              |                -1.8 | NL                 | UMass                 | 43%              |                 1.8 | N/A                |
-|         1 | Memphis                | 64%              |                -3.8 | NL                 | Dayton                | 36%              |                 3.8 | N/A                |
-|         0 | Canisius               | 1%               |                23   | NL                 | UIC                   | 99%              |               -23   | N/A                |
-|         0 | Central Connecticut    | 24%              |                 7.5 | NL                 | Fairfield             | 76%              |                -7.5 | N/A                |
-|         0 | Louisiana-Monroe       | 13%              |                11.6 | NL                 | Tulane                | 87%              |               -11.6 | N/A                |
-|         0 | New Hampshire          | 61%              |                -3   | NL                 | Holy Cross            | 39%              |                 3   | N/A                |
-|         0 | Quinnipiac             | 18%              |                 9.6 | NL                 | Yale                  | 82%              |                -9.6 | N/A                |
-|         0 | Davidson               | 57%              |                -1.8 | NL                 | Florida Atlantic      | 43%              |                 1.8 | N/A                |
-|         0 | Howard                 | 21%              |                 8.5 | NL                 | College of Charleston | 79%              |                -8.5 | N/A                |
-|         0 | IU Indy                | 7%               |                15.6 | NL                 | Tulsa                 | 93%              |               -15.6 | N/A                |
-|         0 | West Georgia           | 44%              |                 1.5 | NL                 | USC Upstate           | 56%              |                -1.5 | N/A                |
-|         0 | North Dakota           | 19%              |                 9.1 | NL                 | Green Bay             | 81%              |                -9.1 | N/A                |
-|         0 | NJIT                   | 22%              |                 8   | NL                 | Sacred Heart          | 78%              |                -8   | N/A                |
-|         0 | Utah State             | 57%              |                -1.8 | NL                 | New Mexico            | 43%              |                 1.8 | N/A                |
-|         0 | Vermont                | 39%              |                 2.8 | NL                 | Hofstra               | 61%              |                -2.8 | N/A                |
-|         0 | Le Moyne               | 30%              |                 5.4 | NL                 | Lafayette             | 70%              |                -5.4 | N/A                |
+|   Neutral | Away                       | Away Win Prob.   |   Away Pred. Spread | Live Away Spread   | Home                | Home Win Prob.   |   Home Pred. Spread | Abs. Pred. Diff.   |
+|----------:|:---------------------------|:-----------------|--------------------:|:-------------------|:--------------------|:-----------------|--------------------:|:-------------------|
+|         0 | Rider                      | 0%               |                41.8 | 45.5               | UConn               | 100%             |               -41.8 | 3.7                |
+|         0 | Central Penn College       | 0%               |                38.7 | NL                 | Coppin State        | 100%             |               -38.7 | N/A                |
+|         0 | Florida A&amp;M                | 2%               |                21.6 | 26.5               | Kennesaw State      | 98%              |               -21.6 | 4.9                |
+|         0 | Binghamton                 | 45%              |                 1.4 | 3.5                | Fairleigh Dickinson | 55%              |                -1.4 | 2.1                |
+|         0 | Southeast Missouri State   | 2%               |                21.3 | 19.5               | Wichita State       | 98%              |               -21.3 | 1.8                |
+|         0 | Champion Christian College | 0%               |                46.8 | NL                 | McNeese State       | 100%             |               -46.8 | N/A                |
+|         0 | Montana State              | 71%              |                -5.9 | -4.5               | South Dakota        | 29%              |                 5.9 | 1.4                |
+|         0 | Washington State           | 15%              |                10.7 | 10.5               | Murray State        | 85%              |               -10.7 | 0.2                |
+|         0 | Lindenwood                 | 19%              |                 9.2 | 7.5                | Missouri State      | 81%              |                -9.2 | 1.7                |
+|         0 | Peru State*                | 3%               |                30.6 | NL                 | Kansas City         | 97%              |               -30.6 | N/A                |
+|         0 | Chicago State              | 16%              |                10.5 | 8.5                | Evansville          | 84%              |               -10.5 | 2.0                |
+|         0 | Western Illinois           | 10%              |                13.2 | 13.5               | Houston Christian   | 90%              |               -13.2 | 0.3                |
+|         0 | Montana                    | 2%               |                21.4 | 23.5               | Arizona State       | 98%              |               -21.4 | 2.1                |
 
 # Top 100 Teams by ELO Rating
 |     | Team              |   Elo Rating |   7 Day Change |
 |----:|:------------------|-------------:|---------------:|
-|   1 | Illinois          |         2215 |            +24 |
-|   2 | Houston           |         2137 |            +10 |
-|   3 | Duke              |         2129 |             +9 |
-|   4 | Florida           |         2118 |             -8 |
-|   5 | Arizona           |         2083 |            +15 |
-|   6 | Vanderbilt        |         2078 |            +30 |
-|   7 | UConn             |         2066 |             -2 |
-|   8 | Kansas            |         2054 |             -9 |
-|   9 | Virginia          |         2047 |            +21 |
-|  10 | Texas Tech        |         2042 |            -20 |
-|  11 | Louisville        |         2041 |            +56 |
+|   1 | Illinois          |         2216 |            +25 |
+|   2 | Houston           |         2146 |            +20 |
+|   3 | Duke              |         2130 |            +10 |
+|   4 | Florida           |         2119 |             -8 |
+|   5 | Arizona           |         2082 |            +13 |
+|   6 | Vanderbilt        |         2078 |            +29 |
+|   7 | UConn             |         2067 |             -2 |
+|   8 | Kansas            |         2055 |             -5 |
+|   9 | Virginia          |         2048 |            +21 |
+|  10 | Louisville        |         2041 |            +54 |
+|  11 | Texas Tech        |         2040 |            -22 |
 |  12 | Miami (FL)        |         2038 |            +15 |
-|  13 | Gonzaga           |         2024 |            +22 |
-|  14 | Texas             |         2023 |            -12 |
-|  15 | St. John&#x27;s (NY)   |         2022 |            +28 |
-|  16 | Michigan State    |         2021 |             +2 |
-|  17 | Alabama           |         2015 |            -33 |
-|  18 | UCLA              |         2006 |            -19 |
-|  19 | Nebraska          |         1990 |             -3 |
-|  20 | Iowa State        |         1988 |            -10 |
-|  21 | USC               |         1985 |            -10 |
-|  22 | Texas A&amp;M         |         1971 |             -7 |
-|  23 | BYU               |         1966 |            -39 |
-|  24 | Marquette         |         1956 |             +1 |
-|  25 | Michigan          |         1956 |            -30 |
-|  26 | Iowa              |         1950 |             +2 |
-|  27 | LSU               |         1944 |             -3 |
-|  28 | Missouri          |         1942 |            -18 |
-|  29 | Indiana           |         1939 |             +4 |
-|  30 | Utah State        |         1939 |            +40 |
-|  31 | Baylor            |         1938 |            -10 |
-|  32 | Cincinnati        |         1928 |            -29 |
-|  33 | Arkansas          |         1928 |             -1 |
-|  34 | Ole Miss          |         1923 |            +49 |
-|  35 | Tennessee         |         1918 |             +3 |
-|  36 | Auburn            |         1915 |            +22 |
-|  37 | West Virginia     |         1910 |            +11 |
-|  38 | Oklahoma State    |         1903 |            +30 |
-|  39 | Xavier            |         1899 |             -7 |
-|  40 | Ohio State        |         1898 |             -7 |
-|  41 | Purdue            |         1894 |            -24 |
-|  42 | TCU               |         1893 |            +25 |
-|  43 | Creighton         |         1891 |            +23 |
-|  44 | Providence        |         1888 |             -6 |
-|  45 | Florida State     |         1878 |            +14 |
+|  13 | Texas             |         2024 |            -14 |
+|  14 | Gonzaga           |         2023 |            +21 |
+|  15 | Michigan State    |         2021 |             +2 |
+|  16 | St. John&#x27;s (NY)   |         2021 |            +27 |
+|  17 | Alabama           |         2016 |            -33 |
+|  18 | UCLA              |         2005 |            -31 |
+|  19 | Nebraska          |         1990 |             +3 |
+|  20 | Iowa State        |         1986 |            -15 |
+|  21 | USC               |         1984 |            -12 |
+|  22 | Texas A&amp;M         |         1969 |            -12 |
+|  23 | BYU               |         1962 |            -43 |
+|  24 | Michigan          |         1957 |            -33 |
+|  25 | Marquette         |         1956 |             -6 |
+|  26 | Iowa              |         1950 |             +3 |
+|  27 | Missouri          |         1943 |            -18 |
+|  28 | LSU               |         1942 |             -5 |
+|  29 | Indiana           |         1940 |             +4 |
+|  30 | Baylor            |         1937 |            -12 |
+|  31 | Cincinnati        |         1929 |             -6 |
+|  32 | Arkansas          |         1928 |             -2 |
+|  33 | Utah State        |         1923 |            +29 |
+|  34 | Ole Miss          |         1922 |            +45 |
+|  35 | Tennessee         |         1919 |             +4 |
+|  36 | Auburn            |         1914 |            +21 |
+|  37 | West Virginia     |         1911 |            +13 |
+|  38 | Ohio State        |         1902 |             -0 |
+|  39 | Xavier            |         1900 |             -7 |
+|  40 | Oklahoma State    |         1894 |             -3 |
+|  41 | Purdue            |         1894 |            -23 |
+|  42 | TCU               |         1893 |            +24 |
+|  43 | Creighton         |         1890 |            +22 |
+|  44 | Providence        |         1887 |             -7 |
+|  45 | Florida State     |         1861 |             -3 |
 |  46 | Villanova         |         1854 |            -13 |
-|  47 | Minnesota         |         1850 |            -12 |
-|  48 | Kentucky          |         1847 |             -6 |
-|  49 | Virginia Tech     |         1847 |            -32 |
-|  50 | Maryland          |         1845 |            -16 |
-|  51 | Georgia           |         1845 |            -17 |
-|  52 | Wisconsin         |         1845 |            +13 |
-|  53 | Grand Canyon      |         1842 |            +25 |
-|  54 | Saint Louis       |         1837 |            -21 |
-|  55 | NC State          |         1836 |             -4 |
-|  56 | UNC               |         1835 |             +3 |
-|  57 | Saint Mary&#x27;s      |         1825 |            +35 |
-|  58 | Oregon            |         1820 |             +3 |
-|  59 | New Mexico        |         1820 |             -1 |
-|  60 | Pitt              |         1812 |            +17 |
-|  61 | DePaul            |         1812 |            +13 |
+|  47 | Kentucky          |         1849 |             -4 |
+|  48 | Minnesota         |         1849 |            -24 |
+|  49 | Wisconsin         |         1847 |            +14 |
+|  50 | Virginia Tech     |         1846 |            -16 |
+|  51 | Georgia           |         1846 |            -16 |
+|  52 | Maryland          |         1845 |            -16 |
+|  53 | NC State          |         1839 |             -0 |
+|  54 | UNC               |         1838 |             +6 |
+|  55 | Grand Canyon      |         1838 |            +20 |
+|  56 | New Mexico        |         1837 |            +16 |
+|  57 | Saint Louis       |         1830 |            -27 |
+|  58 | Saint Mary&#x27;s      |         1823 |            +35 |
+|  59 | Oregon            |         1816 |             -1 |
+|  60 | DePaul            |         1813 |            +13 |
+|  61 | Pitt              |         1812 |            +19 |
 |  62 | Arizona State     |         1809 |            -10 |
-|  63 | VCU               |         1806 |             +5 |
-|  64 | Oklahoma          |         1798 |             -8 |
-|  65 | Mississippi State |         1793 |            -13 |
-|  66 | SMU               |         1792 |            -31 |
+|  63 | VCU               |         1804 |             +1 |
+|  64 | Oklahoma          |         1798 |             -9 |
+|  65 | Mississippi State |         1794 |            -13 |
+|  66 | SMU               |         1790 |            -33 |
 |  67 | Notre Dame        |         1785 |            -11 |
-|  68 | Wichita State     |         1775 |            +16 |
-|  69 | San Diego State   |         1764 |            +19 |
-|  70 | Georgetown        |         1761 |            +10 |
+|  68 | Wichita State     |         1776 |            +17 |
+|  69 | San Diego State   |         1762 |            +16 |
+|  70 | Georgetown        |         1761 |            +11 |
 |  71 | Syracuse          |         1759 |             -1 |
-|  72 | Rutgers           |         1758 |            +12 |
-|  73 | Nevada            |         1755 |            +19 |
-|  74 | Oregon State      |         1755 |             +4 |
-|  75 | High Point        |         1748 |            -19 |
-|  76 | Clemson           |         1745 |            -10 |
-|  77 | Memphis           |         1742 |            +34 |
-|  78 | UCF               |         1739 |             +6 |
-|  79 | South Carolina    |         1735 |            +14 |
-|  80 | Wake Forest       |         1734 |            +11 |
-|  81 | Butler            |         1732 |            +27 |
-|  82 | Seton Hall        |         1727 |             +2 |
-|  83 | Murray State      |         1726 |             -8 |
-|  84 | Stanford          |         1723 |            +13 |
-|  85 | Santa Clara       |         1719 |             -7 |
-|  86 | Washington        |         1713 |            +18 |
-|  87 | George Washington |         1709 |            -14 |
-|  88 | George Mason      |         1702 |            +43 |
-|  89 | Boise State       |         1701 |            +20 |
-|  90 | UCSB              |         1697 |            +16 |
-|  91 | California        |         1690 |            +38 |
-|  92 | Colorado          |         1685 |             -7 |
-|  93 | South Florida     |         1679 |            +18 |
-|  94 | Colorado State    |         1669 |             +8 |
-|  95 | Penn State        |         1666 |             -2 |
-|  96 | Boston College    |         1664 |             +1 |
-|  97 | Wyoming           |         1657 |             -3 |
-|  98 | Kansas State      |         1656 |            -45 |
-|  99 | Dayton            |         1647 |            -22 |
-| 100 | UNLV              |         1640 |            +14 |
+|  72 | Rutgers           |         1759 |            +12 |
+|  73 | Nevada            |         1754 |            +20 |
+|  74 | High Point        |         1748 |            -19 |
+|  75 | Oregon State      |         1744 |             -8 |
+|  76 | Clemson           |         1743 |            -13 |
+|  77 | UCF               |         1740 |             +7 |
+|  78 | Memphis           |         1736 |            +21 |
+|  79 | South Carolina    |         1735 |            +13 |
+|  80 | Wake Forest       |         1734 |            +12 |
+|  81 | Butler            |         1733 |            +22 |
+|  82 | Seton Hall        |         1728 |             +4 |
+|  83 | Murray State      |         1728 |             -6 |
+|  84 | Stanford          |         1728 |            +19 |
+|  85 | Santa Clara       |         1720 |             -3 |
+|  86 | Boise State       |         1715 |            +33 |
+|  87 | George Washington |         1709 |             +5 |
+|  88 | George Mason      |         1704 |            +45 |
+|  89 | UCSB              |         1697 |            +16 |
+|  90 | Wyoming           |         1692 |            +29 |
+|  91 | Washington        |         1691 |             -3 |
+|  92 | South Florida     |         1689 |            +28 |
+|  93 | California        |         1687 |            +36 |
+|  94 | Colorado          |         1683 |             -9 |
+|  95 | Boston College    |         1666 |            +16 |
+|  96 | Colorado State    |         1666 |             +7 |
+|  97 | Penn State        |         1665 |             -3 |
+|  98 | Kansas State      |         1656 |            -44 |
+|  99 | Dayton            |         1654 |             +7 |
+| 100 | Illinois State    |         1639 |            +11 |
 </pre>
     </div>
 
-    <h1>NCAAM ELO Game Predictions - 2026-11-29</h1>
+    <h1>NCAAM ELO Game Predictions - 2026-11-30</h1>
     
     <div class="info">
         <p>Below are predictions for today's Men's college basketball games using a Kalman filter rating model (on an Elo-style scale).</p>
@@ -274,531 +239,146 @@ Note: Teams with * or those written as abbreviations (e.g. BREC) are likely new 
   <tbody>
     <tr>
       <td>0</td>
-      <td>Rice</td>
-      <td>28%</td>
-      <td>6.0</td>
-      <td>-1.5</td>
-      <td>Arkansas State</td>
-      <td>72%</td>
-      <td>-6.0</td>
-      <td>7.5</td>
+      <td>Rider</td>
+      <td>0%</td>
+      <td>41.8</td>
+      <td>45.5</td>
+      <td>UConn</td>
+      <td>100%</td>
+      <td>-41.8</td>
+      <td>3.7</td>
     </tr>
     <tr>
       <td>0</td>
-      <td>Milwaukee</td>
-      <td>4%</td>
-      <td>18.0</td>
-      <td>1.5</td>
-      <td>Oregon State</td>
-      <td>96%</td>
-      <td>-18.0</td>
-      <td>16.5</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Eastern Washington</td>
-      <td>13%</td>
-      <td>11.7</td>
-      <td>33.5</td>
-      <td>Wyoming</td>
-      <td>87%</td>
-      <td>-11.7</td>
-      <td>21.8</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Western Carolina</td>
-      <td>15%</td>
-      <td>10.8</td>
-      <td>4.5</td>
-      <td>Charlotte</td>
-      <td>85%</td>
-      <td>-10.8</td>
-      <td>6.3</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Tennessee State</td>
-      <td>1%</td>
-      <td>23.9</td>
-      <td>12.5</td>
-      <td>Oklahoma State</td>
-      <td>99%</td>
-      <td>-23.9</td>
-      <td>11.4</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Malone</td>
-      <td>5%</td>
-      <td>21.5</td>
+      <td>Central Penn College</td>
+      <td>0%</td>
+      <td>38.7</td>
       <td>NL</td>
-      <td>Kent State</td>
-      <td>95%</td>
-      <td>-21.5</td>
+      <td>Coppin State</td>
+      <td>100%</td>
+      <td>-38.7</td>
       <td>N/A</td>
     </tr>
     <tr>
       <td>0</td>
-      <td>Maryland-Eastern Shore</td>
-      <td>9%</td>
-      <td>14.1</td>
-      <td>15.5</td>
-      <td>Longwood</td>
-      <td>91%</td>
-      <td>-14.1</td>
+      <td>Florida A&M</td>
+      <td>2%</td>
+      <td>21.6</td>
+      <td>26.5</td>
+      <td>Kennesaw State</td>
+      <td>98%</td>
+      <td>-21.6</td>
+      <td>4.9</td>
+    </tr>
+    <tr>
+      <td>0</td>
+      <td>Binghamton</td>
+      <td>45%</td>
       <td>1.4</td>
+      <td>3.5</td>
+      <td>Fairleigh Dickinson</td>
+      <td>55%</td>
+      <td>-1.4</td>
+      <td>2.1</td>
     </tr>
     <tr>
       <td>0</td>
-      <td>West Florida</td>
+      <td>Southeast Missouri State</td>
+      <td>2%</td>
+      <td>21.3</td>
+      <td>19.5</td>
+      <td>Wichita State</td>
+      <td>98%</td>
+      <td>-21.3</td>
+      <td>1.8</td>
+    </tr>
+    <tr>
+      <td>0</td>
+      <td>Champion Christian College</td>
       <td>0%</td>
-      <td>29.0</td>
-      <td>23.5</td>
-      <td>Florida State</td>
+      <td>46.8</td>
+      <td>NL</td>
+      <td>McNeese State</td>
       <td>100%</td>
-      <td>-29.0</td>
-      <td>5.5</td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>South Florida</td>
-      <td>27%</td>
-      <td>6.4</td>
-      <td>7.5</td>
-      <td>Saint Louis</td>
-      <td>73%</td>
-      <td>-6.4</td>
-      <td>1.1</td>
+      <td>-46.8</td>
+      <td>N/A</td>
     </tr>
     <tr>
       <td>0</td>
-      <td>Hampton</td>
-      <td>22%</td>
-      <td>8.0</td>
-      <td>10.5</td>
-      <td>American</td>
-      <td>78%</td>
-      <td>-8.0</td>
-      <td>2.5</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Grambling</td>
-      <td>21%</td>
-      <td>8.4</td>
-      <td>4.5</td>
-      <td>Southern Miss</td>
-      <td>79%</td>
-      <td>-8.4</td>
-      <td>3.9</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>William & Mary</td>
-      <td>29%</td>
-      <td>5.9</td>
-      <td>4.5</td>
-      <td>James Madison</td>
+      <td>Montana State</td>
       <td>71%</td>
       <td>-5.9</td>
+      <td>-4.5</td>
+      <td>South Dakota</td>
+      <td>29%</td>
+      <td>5.9</td>
       <td>1.4</td>
     </tr>
     <tr>
       <td>0</td>
-      <td>Iona</td>
-      <td>49%</td>
+      <td>Washington State</td>
+      <td>15%</td>
+      <td>10.7</td>
+      <td>10.5</td>
+      <td>Murray State</td>
+      <td>85%</td>
+      <td>-10.7</td>
       <td>0.2</td>
-      <td>-2.5</td>
-      <td>Bryant</td>
-      <td>51%</td>
-      <td>-0.2</td>
-      <td>2.7</td>
     </tr>
     <tr>
       <td>0</td>
-      <td>UTSA</td>
-      <td>58%</td>
-      <td>-2.2</td>
-      <td>-1.5</td>
-      <td>SIU-Edwardsville</td>
-      <td>42%</td>
-      <td>2.2</td>
-      <td>0.7</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Queens (NC)</td>
-      <td>0%</td>
-      <td>32.3</td>
-      <td>26.5</td>
-      <td>Houston</td>
-      <td>100%</td>
-      <td>-32.3</td>
-      <td>5.8</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Portland</td>
-      <td>7%</td>
-      <td>15.2</td>
-      <td>20.5</td>
-      <td>Stanford</td>
-      <td>93%</td>
-      <td>-15.2</td>
-      <td>5.3</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Morehead State</td>
-      <td>11%</td>
-      <td>12.8</td>
-      <td>2.5</td>
-      <td>ETSU</td>
-      <td>89%</td>
-      <td>-12.8</td>
-      <td>10.3</td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>North Dakota State</td>
-      <td>13%</td>
-      <td>11.7</td>
-      <td>16.5</td>
-      <td>Boise State</td>
-      <td>87%</td>
-      <td>-11.7</td>
-      <td>4.8</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Tarleton State</td>
-      <td>68%</td>
-      <td>-4.9</td>
-      <td>-10.5</td>
-      <td>Texas Southern</td>
-      <td>32%</td>
-      <td>4.9</td>
-      <td>5.6</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Point University*</td>
-      <td>1%</td>
-      <td>35.1</td>
-      <td>NL</td>
-      <td>Samford</td>
-      <td>99%</td>
-      <td>-35.1</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Arkansas-Monticello</td>
-      <td>0%</td>
-      <td>41.6</td>
-      <td>NL</td>
-      <td>Alabama State</td>
-      <td>100%</td>
-      <td>-41.6</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Nicholls State</td>
-      <td>5%</td>
-      <td>17.0</td>
-      <td>18.5</td>
-      <td>Texas State</td>
-      <td>95%</td>
-      <td>-17.0</td>
-      <td>1.5</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Florida Gulf Coast</td>
-      <td>59%</td>
-      <td>-2.5</td>
-      <td>-2.5</td>
-      <td>New Orleans</td>
-      <td>41%</td>
-      <td>2.5</td>
-      <td>0.0</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Lipscomb</td>
-      <td>1%</td>
-      <td>23.2</td>
-      <td>24.5</td>
-      <td>Ohio State</td>
-      <td>99%</td>
-      <td>-23.2</td>
-      <td>1.3</td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>South Dakota State</td>
-      <td>46%</td>
-      <td>1.1</td>
-      <td>1.5</td>
-      <td>Fresno State</td>
-      <td>54%</td>
-      <td>-1.1</td>
-      <td>0.4</td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>Drake</td>
-      <td>46%</td>
-      <td>0.9</td>
-      <td>1.5</td>
-      <td>North Texas</td>
-      <td>54%</td>
-      <td>-0.9</td>
-      <td>0.6</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Norfolk State</td>
-      <td>1%</td>
-      <td>24.9</td>
-      <td>22.5</td>
-      <td>Washington</td>
-      <td>99%</td>
-      <td>-24.9</td>
-      <td>2.4</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Incarnate Word</td>
-      <td>0%</td>
-      <td>28.3</td>
-      <td>30.5</td>
-      <td>Grand Canyon</td>
-      <td>100%</td>
-      <td>-28.3</td>
-      <td>2.2</td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>Merrimack</td>
-      <td>44%</td>
-      <td>1.6</td>
-      <td>NL</td>
-      <td>Colgate</td>
-      <td>56%</td>
-      <td>-1.6</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>Maine</td>
-      <td>60%</td>
-      <td>-2.6</td>
-      <td>NL</td>
-      <td>Niagara</td>
-      <td>40%</td>
-      <td>2.6</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Dartmouth</td>
-      <td>17%</td>
-      <td>10.2</td>
-      <td>NL</td>
-      <td>Appalachian State</td>
-      <td>83%</td>
-      <td>-10.2</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>UMass-Lowell</td>
-      <td>45%</td>
-      <td>1.2</td>
-      <td>NL</td>
-      <td>Radford</td>
-      <td>55%</td>
-      <td>-1.2</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Loyola (IL)</td>
-      <td>57%</td>
-      <td>-1.8</td>
-      <td>NL</td>
-      <td>UMass</td>
-      <td>43%</td>
-      <td>1.8</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td>Memphis</td>
-      <td>64%</td>
-      <td>-3.8</td>
-      <td>NL</td>
-      <td>Dayton</td>
-      <td>36%</td>
-      <td>3.8</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Canisius</td>
-      <td>1%</td>
-      <td>23.0</td>
-      <td>NL</td>
-      <td>UIC</td>
-      <td>99%</td>
-      <td>-23.0</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Central Connecticut</td>
-      <td>24%</td>
-      <td>7.5</td>
-      <td>NL</td>
-      <td>Fairfield</td>
-      <td>76%</td>
-      <td>-7.5</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Louisiana-Monroe</td>
-      <td>13%</td>
-      <td>11.6</td>
-      <td>NL</td>
-      <td>Tulane</td>
-      <td>87%</td>
-      <td>-11.6</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>New Hampshire</td>
-      <td>61%</td>
-      <td>-3.0</td>
-      <td>NL</td>
-      <td>Holy Cross</td>
-      <td>39%</td>
-      <td>3.0</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Quinnipiac</td>
-      <td>18%</td>
-      <td>9.6</td>
-      <td>NL</td>
-      <td>Yale</td>
-      <td>82%</td>
-      <td>-9.6</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Davidson</td>
-      <td>57%</td>
-      <td>-1.8</td>
-      <td>NL</td>
-      <td>Florida Atlantic</td>
-      <td>43%</td>
-      <td>1.8</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Howard</td>
-      <td>21%</td>
-      <td>8.5</td>
-      <td>NL</td>
-      <td>College of Charleston</td>
-      <td>79%</td>
-      <td>-8.5</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>IU Indy</td>
-      <td>7%</td>
-      <td>15.6</td>
-      <td>NL</td>
-      <td>Tulsa</td>
-      <td>93%</td>
-      <td>-15.6</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>West Georgia</td>
-      <td>44%</td>
-      <td>1.5</td>
-      <td>NL</td>
-      <td>USC Upstate</td>
-      <td>56%</td>
-      <td>-1.5</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>North Dakota</td>
+      <td>Lindenwood</td>
       <td>19%</td>
-      <td>9.1</td>
-      <td>NL</td>
-      <td>Green Bay</td>
+      <td>9.2</td>
+      <td>7.5</td>
+      <td>Missouri State</td>
       <td>81%</td>
-      <td>-9.1</td>
+      <td>-9.2</td>
+      <td>1.7</td>
+    </tr>
+    <tr>
+      <td>0</td>
+      <td>Peru State*</td>
+      <td>3%</td>
+      <td>30.6</td>
+      <td>NL</td>
+      <td>Kansas City</td>
+      <td>97%</td>
+      <td>-30.6</td>
       <td>N/A</td>
     </tr>
     <tr>
       <td>0</td>
-      <td>NJIT</td>
-      <td>22%</td>
-      <td>8.0</td>
-      <td>NL</td>
-      <td>Sacred Heart</td>
-      <td>78%</td>
-      <td>-8.0</td>
-      <td>N/A</td>
+      <td>Chicago State</td>
+      <td>16%</td>
+      <td>10.5</td>
+      <td>8.5</td>
+      <td>Evansville</td>
+      <td>84%</td>
+      <td>-10.5</td>
+      <td>2.0</td>
     </tr>
     <tr>
       <td>0</td>
-      <td>Utah State</td>
-      <td>57%</td>
-      <td>-1.8</td>
-      <td>NL</td>
-      <td>New Mexico</td>
-      <td>43%</td>
-      <td>1.8</td>
-      <td>N/A</td>
+      <td>Western Illinois</td>
+      <td>10%</td>
+      <td>13.2</td>
+      <td>13.5</td>
+      <td>Houston Christian</td>
+      <td>90%</td>
+      <td>-13.2</td>
+      <td>0.3</td>
     </tr>
     <tr>
       <td>0</td>
-      <td>Vermont</td>
-      <td>39%</td>
-      <td>2.8</td>
-      <td>NL</td>
-      <td>Hofstra</td>
-      <td>61%</td>
-      <td>-2.8</td>
-      <td>N/A</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>Le Moyne</td>
-      <td>30%</td>
-      <td>5.4</td>
-      <td>NL</td>
-      <td>Lafayette</td>
-      <td>70%</td>
-      <td>-5.4</td>
-      <td>N/A</td>
+      <td>Montana</td>
+      <td>2%</td>
+      <td>21.4</td>
+      <td>23.5</td>
+      <td>Arizona State</td>
+      <td>98%</td>
+      <td>-21.4</td>
+      <td>2.1</td>
     </tr>
   </tbody>
 </table>
@@ -819,68 +399,68 @@ Note: Teams with * or those written as abbreviations (e.g. BREC) are likely new 
     <tr>
       <th>0</th>
       <td>Illinois</td>
-      <td>2215.0</td>
-      <td>+24</td>
+      <td>2216.0</td>
+      <td>+25</td>
     </tr>
     <tr>
       <th>1</th>
       <td>Houston</td>
-      <td>2137.0</td>
-      <td>+10</td>
+      <td>2146.0</td>
+      <td>+20</td>
     </tr>
     <tr>
       <th>2</th>
       <td>Duke</td>
-      <td>2129.0</td>
-      <td>+9</td>
+      <td>2130.0</td>
+      <td>+10</td>
     </tr>
     <tr>
       <th>3</th>
       <td>Florida</td>
-      <td>2118.0</td>
+      <td>2119.0</td>
       <td>-8</td>
     </tr>
     <tr>
       <th>4</th>
       <td>Arizona</td>
-      <td>2083.0</td>
-      <td>+15</td>
+      <td>2082.0</td>
+      <td>+13</td>
     </tr>
     <tr>
       <th>5</th>
       <td>Vanderbilt</td>
       <td>2078.0</td>
-      <td>+30</td>
+      <td>+29</td>
     </tr>
     <tr>
       <th>6</th>
       <td>UConn</td>
-      <td>2066.0</td>
+      <td>2067.0</td>
       <td>-2</td>
     </tr>
     <tr>
       <th>7</th>
       <td>Kansas</td>
-      <td>2054.0</td>
-      <td>-9</td>
+      <td>2055.0</td>
+      <td>-5</td>
     </tr>
     <tr>
       <th>8</th>
       <td>Virginia</td>
-      <td>2047.0</td>
+      <td>2048.0</td>
       <td>+21</td>
     </tr>
     <tr>
       <th>9</th>
-      <td>Texas Tech</td>
-      <td>2042.0</td>
-      <td>-20</td>
+      <td>Louisville</td>
+      <td>2041.0</td>
+      <td>+54</td>
     </tr>
     <tr>
       <th>10</th>
-      <td>Louisville</td>
-      <td>2041.0</td>
-      <td>+56</td>
+      <td>Texas Tech</td>
+      <td>2040.0</td>
+      <td>-22</td>
     </tr>
     <tr>
       <th>11</th>
@@ -890,201 +470,201 @@ Note: Teams with * or those written as abbreviations (e.g. BREC) are likely new 
     </tr>
     <tr>
       <th>12</th>
-      <td>Gonzaga</td>
+      <td>Texas</td>
       <td>2024.0</td>
-      <td>+22</td>
+      <td>-14</td>
     </tr>
     <tr>
       <th>13</th>
-      <td>Texas</td>
+      <td>Gonzaga</td>
       <td>2023.0</td>
-      <td>-12</td>
+      <td>+21</td>
     </tr>
     <tr>
       <th>14</th>
-      <td>St. John's (NY)</td>
-      <td>2022.0</td>
-      <td>+28</td>
-    </tr>
-    <tr>
-      <th>15</th>
       <td>Michigan State</td>
       <td>2021.0</td>
       <td>+2</td>
     </tr>
     <tr>
+      <th>15</th>
+      <td>St. John's (NY)</td>
+      <td>2021.0</td>
+      <td>+27</td>
+    </tr>
+    <tr>
       <th>16</th>
       <td>Alabama</td>
-      <td>2015.0</td>
+      <td>2016.0</td>
       <td>-33</td>
     </tr>
     <tr>
       <th>17</th>
       <td>UCLA</td>
-      <td>2006.0</td>
-      <td>-19</td>
+      <td>2005.0</td>
+      <td>-31</td>
     </tr>
     <tr>
       <th>18</th>
       <td>Nebraska</td>
       <td>1990.0</td>
-      <td>-3</td>
+      <td>+3</td>
     </tr>
     <tr>
       <th>19</th>
       <td>Iowa State</td>
-      <td>1988.0</td>
-      <td>-10</td>
+      <td>1986.0</td>
+      <td>-15</td>
     </tr>
     <tr>
       <th>20</th>
       <td>USC</td>
-      <td>1985.0</td>
-      <td>-10</td>
+      <td>1984.0</td>
+      <td>-12</td>
     </tr>
     <tr>
       <th>21</th>
       <td>Texas A&M</td>
-      <td>1971.0</td>
-      <td>-7</td>
+      <td>1969.0</td>
+      <td>-12</td>
     </tr>
     <tr>
       <th>22</th>
       <td>BYU</td>
-      <td>1966.0</td>
-      <td>-39</td>
+      <td>1962.0</td>
+      <td>-43</td>
     </tr>
     <tr>
       <th>23</th>
-      <td>Marquette</td>
-      <td>1956.0</td>
-      <td>+1</td>
+      <td>Michigan</td>
+      <td>1957.0</td>
+      <td>-33</td>
     </tr>
     <tr>
       <th>24</th>
-      <td>Michigan</td>
+      <td>Marquette</td>
       <td>1956.0</td>
-      <td>-30</td>
+      <td>-6</td>
     </tr>
     <tr>
       <th>25</th>
       <td>Iowa</td>
       <td>1950.0</td>
-      <td>+2</td>
+      <td>+3</td>
     </tr>
     <tr>
       <th>26</th>
-      <td>LSU</td>
-      <td>1944.0</td>
-      <td>-3</td>
+      <td>Missouri</td>
+      <td>1943.0</td>
+      <td>-18</td>
     </tr>
     <tr>
       <th>27</th>
-      <td>Missouri</td>
+      <td>LSU</td>
       <td>1942.0</td>
-      <td>-18</td>
+      <td>-5</td>
     </tr>
     <tr>
       <th>28</th>
       <td>Indiana</td>
-      <td>1939.0</td>
+      <td>1940.0</td>
       <td>+4</td>
     </tr>
     <tr>
       <th>29</th>
-      <td>Utah State</td>
-      <td>1939.0</td>
-      <td>+40</td>
+      <td>Baylor</td>
+      <td>1937.0</td>
+      <td>-12</td>
     </tr>
     <tr>
       <th>30</th>
-      <td>Baylor</td>
-      <td>1938.0</td>
-      <td>-10</td>
+      <td>Cincinnati</td>
+      <td>1929.0</td>
+      <td>-6</td>
     </tr>
     <tr>
       <th>31</th>
-      <td>Cincinnati</td>
+      <td>Arkansas</td>
       <td>1928.0</td>
-      <td>-29</td>
+      <td>-2</td>
     </tr>
     <tr>
       <th>32</th>
-      <td>Arkansas</td>
-      <td>1928.0</td>
-      <td>-1</td>
+      <td>Utah State</td>
+      <td>1923.0</td>
+      <td>+29</td>
     </tr>
     <tr>
       <th>33</th>
       <td>Ole Miss</td>
-      <td>1923.0</td>
-      <td>+49</td>
+      <td>1922.0</td>
+      <td>+45</td>
     </tr>
     <tr>
       <th>34</th>
       <td>Tennessee</td>
-      <td>1918.0</td>
-      <td>+3</td>
+      <td>1919.0</td>
+      <td>+4</td>
     </tr>
     <tr>
       <th>35</th>
       <td>Auburn</td>
-      <td>1915.0</td>
-      <td>+22</td>
+      <td>1914.0</td>
+      <td>+21</td>
     </tr>
     <tr>
       <th>36</th>
       <td>West Virginia</td>
-      <td>1910.0</td>
-      <td>+11</td>
+      <td>1911.0</td>
+      <td>+13</td>
     </tr>
     <tr>
       <th>37</th>
-      <td>Oklahoma State</td>
-      <td>1903.0</td>
-      <td>+30</td>
+      <td>Ohio State</td>
+      <td>1902.0</td>
+      <td>-0</td>
     </tr>
     <tr>
       <th>38</th>
       <td>Xavier</td>
-      <td>1899.0</td>
+      <td>1900.0</td>
       <td>-7</td>
     </tr>
     <tr>
       <th>39</th>
-      <td>Ohio State</td>
-      <td>1898.0</td>
-      <td>-7</td>
+      <td>Oklahoma State</td>
+      <td>1894.0</td>
+      <td>-3</td>
     </tr>
     <tr>
       <th>40</th>
       <td>Purdue</td>
       <td>1894.0</td>
-      <td>-24</td>
+      <td>-23</td>
     </tr>
     <tr>
       <th>41</th>
       <td>TCU</td>
       <td>1893.0</td>
-      <td>+25</td>
+      <td>+24</td>
     </tr>
     <tr>
       <th>42</th>
       <td>Creighton</td>
-      <td>1891.0</td>
-      <td>+23</td>
+      <td>1890.0</td>
+      <td>+22</td>
     </tr>
     <tr>
       <th>43</th>
       <td>Providence</td>
-      <td>1888.0</td>
-      <td>-6</td>
+      <td>1887.0</td>
+      <td>-7</td>
     </tr>
     <tr>
       <th>44</th>
       <td>Florida State</td>
-      <td>1878.0</td>
-      <td>+14</td>
+      <td>1861.0</td>
+      <td>-3</td>
     </tr>
     <tr>
       <th>45</th>
@@ -1094,93 +674,93 @@ Note: Teams with * or those written as abbreviations (e.g. BREC) are likely new 
     </tr>
     <tr>
       <th>46</th>
-      <td>Minnesota</td>
-      <td>1850.0</td>
-      <td>-12</td>
+      <td>Kentucky</td>
+      <td>1849.0</td>
+      <td>-4</td>
     </tr>
     <tr>
       <th>47</th>
-      <td>Kentucky</td>
-      <td>1847.0</td>
-      <td>-6</td>
+      <td>Minnesota</td>
+      <td>1849.0</td>
+      <td>-24</td>
     </tr>
     <tr>
       <th>48</th>
-      <td>Virginia Tech</td>
+      <td>Wisconsin</td>
       <td>1847.0</td>
-      <td>-32</td>
+      <td>+14</td>
     </tr>
     <tr>
       <th>49</th>
-      <td>Maryland</td>
-      <td>1845.0</td>
+      <td>Virginia Tech</td>
+      <td>1846.0</td>
       <td>-16</td>
     </tr>
     <tr>
       <th>50</th>
       <td>Georgia</td>
-      <td>1845.0</td>
-      <td>-17</td>
+      <td>1846.0</td>
+      <td>-16</td>
     </tr>
     <tr>
       <th>51</th>
-      <td>Wisconsin</td>
+      <td>Maryland</td>
       <td>1845.0</td>
-      <td>+13</td>
+      <td>-16</td>
     </tr>
     <tr>
       <th>52</th>
-      <td>Grand Canyon</td>
-      <td>1842.0</td>
-      <td>+25</td>
+      <td>NC State</td>
+      <td>1839.0</td>
+      <td>-0</td>
     </tr>
     <tr>
       <th>53</th>
-      <td>Saint Louis</td>
-      <td>1837.0</td>
-      <td>-21</td>
+      <td>UNC</td>
+      <td>1838.0</td>
+      <td>+6</td>
     </tr>
     <tr>
       <th>54</th>
-      <td>NC State</td>
-      <td>1836.0</td>
-      <td>-4</td>
+      <td>Grand Canyon</td>
+      <td>1838.0</td>
+      <td>+20</td>
     </tr>
     <tr>
       <th>55</th>
-      <td>UNC</td>
-      <td>1835.0</td>
-      <td>+3</td>
+      <td>New Mexico</td>
+      <td>1837.0</td>
+      <td>+16</td>
     </tr>
     <tr>
       <th>56</th>
-      <td>Saint Mary's</td>
-      <td>1825.0</td>
-      <td>+35</td>
+      <td>Saint Louis</td>
+      <td>1830.0</td>
+      <td>-27</td>
     </tr>
     <tr>
       <th>57</th>
-      <td>Oregon</td>
-      <td>1820.0</td>
-      <td>+3</td>
+      <td>Saint Mary's</td>
+      <td>1823.0</td>
+      <td>+35</td>
     </tr>
     <tr>
       <th>58</th>
-      <td>New Mexico</td>
-      <td>1820.0</td>
+      <td>Oregon</td>
+      <td>1816.0</td>
       <td>-1</td>
     </tr>
     <tr>
       <th>59</th>
-      <td>Pitt</td>
-      <td>1812.0</td>
-      <td>+17</td>
+      <td>DePaul</td>
+      <td>1813.0</td>
+      <td>+13</td>
     </tr>
     <tr>
       <th>60</th>
-      <td>DePaul</td>
+      <td>Pitt</td>
       <td>1812.0</td>
-      <td>+13</td>
+      <td>+19</td>
     </tr>
     <tr>
       <th>61</th>
@@ -1191,26 +771,26 @@ Note: Teams with * or those written as abbreviations (e.g. BREC) are likely new 
     <tr>
       <th>62</th>
       <td>VCU</td>
-      <td>1806.0</td>
-      <td>+5</td>
+      <td>1804.0</td>
+      <td>+1</td>
     </tr>
     <tr>
       <th>63</th>
       <td>Oklahoma</td>
       <td>1798.0</td>
-      <td>-8</td>
+      <td>-9</td>
     </tr>
     <tr>
       <th>64</th>
       <td>Mississippi State</td>
-      <td>1793.0</td>
+      <td>1794.0</td>
       <td>-13</td>
     </tr>
     <tr>
       <th>65</th>
       <td>SMU</td>
-      <td>1792.0</td>
-      <td>-31</td>
+      <td>1790.0</td>
+      <td>-33</td>
     </tr>
     <tr>
       <th>66</th>
@@ -1221,20 +801,20 @@ Note: Teams with * or those written as abbreviations (e.g. BREC) are likely new 
     <tr>
       <th>67</th>
       <td>Wichita State</td>
-      <td>1775.0</td>
-      <td>+16</td>
+      <td>1776.0</td>
+      <td>+17</td>
     </tr>
     <tr>
       <th>68</th>
       <td>San Diego State</td>
-      <td>1764.0</td>
-      <td>+19</td>
+      <td>1762.0</td>
+      <td>+16</td>
     </tr>
     <tr>
       <th>69</th>
       <td>Georgetown</td>
       <td>1761.0</td>
-      <td>+10</td>
+      <td>+11</td>
     </tr>
     <tr>
       <th>70</th>
@@ -1245,176 +825,176 @@ Note: Teams with * or those written as abbreviations (e.g. BREC) are likely new 
     <tr>
       <th>71</th>
       <td>Rutgers</td>
-      <td>1758.0</td>
+      <td>1759.0</td>
       <td>+12</td>
     </tr>
     <tr>
       <th>72</th>
       <td>Nevada</td>
-      <td>1755.0</td>
-      <td>+19</td>
+      <td>1754.0</td>
+      <td>+20</td>
     </tr>
     <tr>
       <th>73</th>
-      <td>Oregon State</td>
-      <td>1755.0</td>
-      <td>+4</td>
-    </tr>
-    <tr>
-      <th>74</th>
       <td>High Point</td>
       <td>1748.0</td>
       <td>-19</td>
     </tr>
     <tr>
+      <th>74</th>
+      <td>Oregon State</td>
+      <td>1744.0</td>
+      <td>-8</td>
+    </tr>
+    <tr>
       <th>75</th>
       <td>Clemson</td>
-      <td>1745.0</td>
-      <td>-10</td>
+      <td>1743.0</td>
+      <td>-13</td>
     </tr>
     <tr>
       <th>76</th>
-      <td>Memphis</td>
-      <td>1742.0</td>
-      <td>+34</td>
+      <td>UCF</td>
+      <td>1740.0</td>
+      <td>+7</td>
     </tr>
     <tr>
       <th>77</th>
-      <td>UCF</td>
-      <td>1739.0</td>
-      <td>+6</td>
+      <td>Memphis</td>
+      <td>1736.0</td>
+      <td>+21</td>
     </tr>
     <tr>
       <th>78</th>
       <td>South Carolina</td>
       <td>1735.0</td>
-      <td>+14</td>
+      <td>+13</td>
     </tr>
     <tr>
       <th>79</th>
       <td>Wake Forest</td>
       <td>1734.0</td>
-      <td>+11</td>
+      <td>+12</td>
     </tr>
     <tr>
       <th>80</th>
       <td>Butler</td>
-      <td>1732.0</td>
-      <td>+27</td>
+      <td>1733.0</td>
+      <td>+22</td>
     </tr>
     <tr>
       <th>81</th>
       <td>Seton Hall</td>
-      <td>1727.0</td>
-      <td>+2</td>
+      <td>1728.0</td>
+      <td>+4</td>
     </tr>
     <tr>
       <th>82</th>
       <td>Murray State</td>
-      <td>1726.0</td>
-      <td>-8</td>
+      <td>1728.0</td>
+      <td>-6</td>
     </tr>
     <tr>
       <th>83</th>
       <td>Stanford</td>
-      <td>1723.0</td>
-      <td>+13</td>
+      <td>1728.0</td>
+      <td>+19</td>
     </tr>
     <tr>
       <th>84</th>
       <td>Santa Clara</td>
-      <td>1719.0</td>
-      <td>-7</td>
+      <td>1720.0</td>
+      <td>-3</td>
     </tr>
     <tr>
       <th>85</th>
-      <td>Washington</td>
-      <td>1713.0</td>
-      <td>+18</td>
+      <td>Boise State</td>
+      <td>1715.0</td>
+      <td>+33</td>
     </tr>
     <tr>
       <th>86</th>
       <td>George Washington</td>
       <td>1709.0</td>
-      <td>-14</td>
+      <td>+5</td>
     </tr>
     <tr>
       <th>87</th>
       <td>George Mason</td>
-      <td>1702.0</td>
-      <td>+43</td>
+      <td>1704.0</td>
+      <td>+45</td>
     </tr>
     <tr>
       <th>88</th>
-      <td>Boise State</td>
-      <td>1701.0</td>
-      <td>+20</td>
-    </tr>
-    <tr>
-      <th>89</th>
       <td>UCSB</td>
       <td>1697.0</td>
       <td>+16</td>
     </tr>
     <tr>
+      <th>89</th>
+      <td>Wyoming</td>
+      <td>1692.0</td>
+      <td>+29</td>
+    </tr>
+    <tr>
       <th>90</th>
-      <td>California</td>
-      <td>1690.0</td>
-      <td>+38</td>
+      <td>Washington</td>
+      <td>1691.0</td>
+      <td>-3</td>
     </tr>
     <tr>
       <th>91</th>
-      <td>Colorado</td>
-      <td>1685.0</td>
-      <td>-7</td>
+      <td>South Florida</td>
+      <td>1689.0</td>
+      <td>+28</td>
     </tr>
     <tr>
       <th>92</th>
-      <td>South Florida</td>
-      <td>1679.0</td>
-      <td>+18</td>
+      <td>California</td>
+      <td>1687.0</td>
+      <td>+36</td>
     </tr>
     <tr>
       <th>93</th>
-      <td>Colorado State</td>
-      <td>1669.0</td>
-      <td>+8</td>
+      <td>Colorado</td>
+      <td>1683.0</td>
+      <td>-9</td>
     </tr>
     <tr>
       <th>94</th>
-      <td>Penn State</td>
+      <td>Boston College</td>
       <td>1666.0</td>
-      <td>-2</td>
+      <td>+16</td>
     </tr>
     <tr>
       <th>95</th>
-      <td>Boston College</td>
-      <td>1664.0</td>
-      <td>+1</td>
+      <td>Colorado State</td>
+      <td>1666.0</td>
+      <td>+7</td>
     </tr>
     <tr>
       <th>96</th>
-      <td>Wyoming</td>
-      <td>1657.0</td>
+      <td>Penn State</td>
+      <td>1665.0</td>
       <td>-3</td>
     </tr>
     <tr>
       <th>97</th>
       <td>Kansas State</td>
       <td>1656.0</td>
-      <td>-45</td>
+      <td>-44</td>
     </tr>
     <tr>
       <th>98</th>
       <td>Dayton</td>
-      <td>1647.0</td>
-      <td>-22</td>
+      <td>1654.0</td>
+      <td>+7</td>
     </tr>
     <tr>
       <th>99</th>
-      <td>UNLV</td>
-      <td>1640.0</td>
-      <td>+14</td>
+      <td>Illinois State</td>
+      <td>1639.0</td>
+      <td>+11</td>
     </tr>
   </tbody>
 </table>
