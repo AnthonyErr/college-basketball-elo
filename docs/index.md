@@ -5,19 +5,19 @@ Note: Teams with * or those written as abbreviations (e.g. BREC) are likely new 
 
 |   Neutral | Away                       | Away Win Prob.   |   Away Pred. Spread | Live Away Spread   | Home                | Home Win Prob.   |   Home Pred. Spread | Abs. Pred. Diff.   |
 |----------:|:---------------------------|:-----------------|--------------------:|:-------------------|:--------------------|:-----------------|--------------------:|:-------------------|
-|         0 | Rider                      | 0%               |                41.8 | 45.5               | UConn               | 100%             |               -41.8 | 3.7                |
+|         0 | Rider                      | 0%               |                41.8 | NL                 | UConn               | 100%             |               -41.8 | N/A                |
 |         0 | Central Penn College       | 0%               |                38.7 | NL                 | Coppin State        | 100%             |               -38.7 | N/A                |
-|         0 | Florida A&M                | 2%               |                21.6 | 26.5               | Kennesaw State      | 98%              |               -21.6 | 4.9                |
-|         0 | Binghamton                 | 45%              |                 1.4 | 3.5                | Fairleigh Dickinson | 55%              |                -1.4 | 2.1                |
-|         0 | Southeast Missouri State   | 2%               |                21.3 | 19.5               | Wichita State       | 98%              |               -21.3 | 1.8                |
+|         0 | Binghamton                 | 45%              |                 1.4 | NL                 | Fairleigh Dickinson | 55%              |                -1.4 | N/A                |
+|         0 | Florida A&M                | 2%               |                21.6 | NL                 | Kennesaw State      | 98%              |               -21.6 | N/A                |
 |         0 | Champion Christian College | 0%               |                46.8 | NL                 | McNeese State       | 100%             |               -46.8 | N/A                |
-|         0 | Montana State              | 71%              |                -5.9 | -4.5               | South Dakota        | 29%              |                 5.9 | 1.4                |
-|         0 | Washington State           | 15%              |                10.7 | 10.5               | Murray State        | 85%              |               -10.7 | 0.2                |
-|         0 | Lindenwood                 | 19%              |                 9.2 | 7.5                | Missouri State      | 81%              |                -9.2 | 1.7                |
+|         0 | Southeast Missouri State   | 2%               |                21.3 | NL                 | Wichita State       | 98%              |               -21.3 | N/A                |
+|         0 | Lindenwood                 | 19%              |                 9.2 | NL                 | Missouri State      | 81%              |                -9.2 | N/A                |
+|         0 | Montana State              | 71%              |                -5.9 | NL                 | South Dakota        | 29%              |                 5.9 | N/A                |
 |         0 | Peru State*                | 3%               |                30.6 | NL                 | Kansas City         | 97%              |               -30.6 | N/A                |
-|         0 | Chicago State              | 16%              |                10.5 | 8.5                | Evansville          | 84%              |               -10.5 | 2.0                |
-|         0 | Western Illinois           | 10%              |                13.2 | 13.5               | Houston Christian   | 90%              |               -13.2 | 0.3                |
-|         0 | Montana                    | 2%               |                21.4 | 23.5               | Arizona State       | 98%              |               -21.4 | 2.1                |
+|         0 | Western Illinois           | 10%              |                13.2 | NL                 | Houston Christian   | 90%              |               -13.2 | N/A                |
+|         0 | Washington State           | 15%              |                10.7 | NL                 | Murray State        | 85%              |               -10.7 | N/A                |
+|         0 | Chicago State              | 16%              |                10.5 | NL                 | Evansville          | 84%              |               -10.5 | N/A                |
+|         0 | Montana                    | 2%               |                21.4 | NL                 | Arizona State       | 98%              |               -21.4 | N/A                |
 
 # Top 100 Teams by ELO Rating
 |     | Team              |   Elo Rating |   7 Day Change |
